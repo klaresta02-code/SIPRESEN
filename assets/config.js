@@ -4,8 +4,10 @@
 // Isi dua nilai di bawah dengan milik project Supabase Anda:
 //   1. Buka https://supabase.com/dashboard -> pilih project Anda.
 //   2. Menu "Project Settings" (ikon gerigi) -> "API".
-//   3. Salin "Project URL" ke SUPABASE_URL.
-//   4. Salin "anon public" key ke SUPABASE_ANON_KEY.
+//   3. Salin "Project URL" ke SUPABASE_URL (tanpa /rest/v1/).
+//   4. Salin "anon public" key ke SUPABASE_ANON_KEY. Di Supabase versi baru,
+//      nilainya ada di Settings > API Keys dengan nama "Publishable key"
+//      (diawali "sb_publishable_..."). JANGAN pakai "Secret keys" (sb_secret_...).
 //
 // Catatan keamanan:
 //   - anon key memang boleh tampil di kode publik (tanpa anon key apa pun
@@ -18,7 +20,7 @@
 //   - 'production' -> kotak akun demo disembunyikan (pakai ini saat website online).
 // ============================================================
 window.SIPRESEN_CONFIG = {
-  SUPABASE_URL: 'GANTI_DENGAN_PROJECT_URL',
-  SUPABASE_ANON_KEY: 'GANTI_DENGAN_ANON_KEY',
+  SUPABASE_URL: 'https://obgldrubldimgxlncrae.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_mtBPZ7PTJjG7-8YTFYaaLQ_fnG1rwDI',
   APP_ENV: 'production'
 };
