@@ -456,7 +456,7 @@
           '<form id="formLogin" method="post" autocomplete="off" novalidate>' +
             '<div class="mb-3"><label class="form-label" for="kodeSekolah">Kode Sekolah</label>' +
               '<div class="input-group"><span class="input-group-text bg-white border-end-0" style="border-radius:10px 0 0 10px"><i class="bi bi-building text-muted"></i></span>' +
-              '<input type="text" id="kodeSekolah" name="kode_sekolah" class="form-control border-start-0 text-uppercase" required autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Contoh: DEMO"></div>' +
+              '<input type="text" id="kodeSekolah" name="kode_sekolah" class="form-control border-start-0 text-uppercase" required autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Masukkan kode sekolah"></div>' +
               '<div class="form-text">Kode sekolah diberikan oleh admin sekolah Anda.</div></div>' +
             '<div class="mb-3"><label class="form-label" for="username">Username</label>' +
               '<div class="input-group"><span class="input-group-text bg-white border-end-0" style="border-radius:10px 0 0 10px"><i class="bi bi-person text-muted"></i></span>' +
